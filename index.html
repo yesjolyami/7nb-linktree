@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/file.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- Primary Meta Tags -->
+    <title>7NB | Пандора интернета</title>
+    <meta name="title" content="NB | Пандора интернета" />
+    <meta name="description" content="Единая точка входа во все социальные сети Seven7NB. YouTube, Twitch, Telegram и еще 25+ платформ в одном интерфейсе." />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="7NB | Тотальное присутствие" />
+    <meta property="og:description" content="Синхронизация всех медиа-платформ в стиле единой ОС. Статус: Online." />
+    <meta property="og:image" content="/og-preview.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://7nb-life.com/" />
+    <meta property="twitter:title" content="7NB | Digital Ecosystem" />
+    <meta property="twitter:description" content="Пандора интернета. Все ссылки в одном месте." />
+    <meta property="twitter:image" content="/og-preview.png" />
+
+    <!-- Fonts Preconnect (Speed Optimization) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Critical CSS: Предотвращает белый экран при загрузке темной темы -->
+    <style>
+      body {
+        margin: 0;
+        background-color: #000000;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      /* Кастомный скроллбар в стиле macOS */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.1);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
