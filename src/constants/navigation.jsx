@@ -1,46 +1,48 @@
 import { 
-  Send, Instagram, Youtube, Twitch, Twitter, 
-  Music2, Globe, Video, Zap, Radio, 
-  Heart, Star, DollarSign, Lock, 
-  MessageSquare, Ghost, CreditCard, LayoutGrid 
-} from 'lucide-react';
+  FaTelegramPlane, FaInstagram, FaYoutube, FaTwitch, FaTwitter, 
+  FaTiktok, FaDiscord, FaDonate, FaPatreon, FaBook, FaShoppingBag, FaEnvelope, FaBolt
+} from 'react-icons/fa';
 
 export const DOCK_APPS = [
-  { id: 'tg', title: 'Telegram', url: 'https://t.me/seven7nb', icon: <Send strokeWidth={1.5} /> },
-  { id: 'yt', title: 'YouTube', url: 'https://www.youtube.com/@7seven7nb', icon: <Youtube strokeWidth={1.5} /> },
-  { id: 'inst', title: 'Instagram', url: 'https://www.instagram.com/sakovich7nb...', icon: <Instagram strokeWidth={1.5} /> },
-  { id: 'tt', title: 'TikTok', url: 'https://www.tiktok.com/@7seven7nb...', icon: <Music2 strokeWidth={1.5} /> },
-  { id: 'vk', title: 'VK Видео', url: 'https://vkvideo.ru/@club233732068', icon: <Video strokeWidth={1.5} /> },
+  { id: 'yt', title: {ru: 'YouTube', en: 'YouTube'}, url: 'https://www.youtube.com/channel/UCiCdwVZBORkKjovjkjm6uNw', icon: <FaYoutube /> },
+  { id: 'tg', title: {ru: 'Телеграм', en: 'Telegram'}, url: 'https://t.me/seven7nb', icon: <FaTelegramPlane /> },
+  { id: 'tw', title: {ru: 'X', en: 'X'}, url: 'https://x.com/seven7nb', icon: <FaTwitter /> },
+  { id: 'twich', title: {ru: 'Твич', en: 'Twitch'}, url: 'https://www.twitch.tv/7nblife', icon: <FaTwitch /> },
+  { id: 'disc', title: {ru: 'Дискорд', en: 'Discord'}, url: 'https://discord.gg/qsrYzpny', icon: <FaDiscord /> },
 ];
 
 export const LAUNCHPAD_CATEGORIES = [
-  { 
-    title: 'STREAMING & VIDEO', 
+  {
+    title: {ru: 'СТРИМИНГ И ВИДЕО', en: 'STREAMING & VIDEO'},
     apps: [
-      { id: 'twitch', title: 'Twitch', url: 'https://www.twitch.tv/7nblife', icon: <Twitch /> },
-      { id: 'kick', title: 'Kick', url: 'https://kick.com/7nblife', icon: <Zap /> },
-      { id: 'rumble', title: 'Rumble', url: 'https://rumble.com/user/Seven7NB', icon: <Radio /> },
-      { id: 'rutube', title: 'RUTUBE', url: 'https://rutube.ru/channel/71848516/', icon: <Video /> },
-      { id: 'dzen', title: 'Дзен', url: 'https://dzen.ru/id/698708a270e05f1351e2a0ed', icon: <LayoutGrid /> },
+      { id: 'yt-main', title: {ru: 'YouTube (основа)', en: 'YouTube Core'}, url: 'https://www.youtube.com/channel/UCiCdwVZBORkKjovjkjm6uNw', icon: <FaYoutube /> },
+      { id: 'twitch', title: {ru: 'Twitch', en: 'Twitch'}, url: 'https://www.twitch.tv/7nblife', icon: <FaTwitch /> },
+      { id: 'youtube-news', title: {ru: 'YouTube Новости', en: 'YouTube News'}, url: 'https://www.youtube.com', icon: <FaYoutube /> },
     ]
   },
-  { 
-    title: 'SOCIAL NETWORKS', 
+  {
+    title: {ru: 'СОЦИАЛЬНЫЕ СЕТИ', en: 'SOCIAL NETWORKS'},
     apps: [
-      { id: 'x', title: 'X (Twitter)', url: 'https://x.com/seven7nb', icon: <Twitter /> },
-      { id: 'fb', title: 'Facebook', url: 'https://www.facebook.com/share/g/1Pu2Q9v8rP/', icon: <Globe /> },
-      { id: 'ok', title: 'OK', url: 'https://ok.ru/group/70000045113011', icon: <Globe /> },
-      { id: 'snap', title: 'Snapchat', url: '#', icon: <Ghost /> },
-      { id: 'disc', title: 'Discord', url: '#', icon: <MessageSquare /> },
+      { id: 'x', title: {ru: 'X (Twitter)', en: 'X (Twitter)'}, url: 'https://x.com/seven7nb', icon: <FaTwitter /> },
+      { id: 'inst', title: {ru: 'Instagram', en: 'Instagram'}, url: 'https://www.instagram.com/sakovich7nb', icon: <FaInstagram /> },
+      { id: 'tg', title: {ru: 'Телеграм', en: 'Telegram'}, url: 'https://t.me/seven7nb', icon: <FaTelegramPlane /> },
+      { id: 'disc', title: {ru: 'Дискорд', en: 'Discord'}, url: 'https://discord.gg/qsrYzpny', icon: <FaDiscord /> },
+      { id: 'tiktok', title: {ru: 'TikTok', en: 'TikTok'}, url: 'https://www.tiktok.com/@7seven7nb', icon: <FaTiktok /> },
     ]
   },
-  { 
-    title: 'MONETIZATION', 
+  {
+    title: {ru: 'МОНЕТИЗАЦИЯ', en: 'MONETIZATION'},
     apps: [
-      { id: 'boosty', title: 'Boosty', url: 'https://boosty.to/7nb', icon: <DollarSign /> },
-      { id: 'patreon', title: 'Patreon', url: 'https://www.patreon.com/cw/7NB', icon: <DollarSign /> },
-      { id: 'of', title: 'OnlyFans', url: 'https://onlyfans.com/seven7nb', icon: <Lock /> },
-      { id: 'da', title: 'DonationAlerts', url: '#', icon: <CreditCard /> },
+      { id: 'donate', title: {ru: 'DonationAlerts', en: 'DonationAlerts'}, url: 'https://www.donationalerts.com/r/7nb', icon: <FaDonate /> },
+      { id: 'boosty', title: {ru: 'Boosty', en: 'Boosty'}, url: 'https://boosty.to/7nb', icon: <FaBolt /> },
+      { id: 'patreon', title: {ru: 'Patreon', en: 'Patreon'}, url: 'https://www.patreon.com/cw/7NB', icon: <FaPatreon /> }
     ]
-  }
+  },
+  {
+    title: {ru: 'МАГАЗИН', en: 'SHOP'},
+    apps: [
+      { id: 'books', title: {ru: 'Книги', en: 'Books'}, url: '#', icon: <FaBook /> },
+      { id: 'merch', title: {ru: 'Мерч', en: 'Merch'}, url: '#', icon: <FaShoppingBag /> },
+    ]
+  },
 ];

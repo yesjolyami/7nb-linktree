@@ -11,19 +11,20 @@ export const Logo7NB = () => (
       x="50%" 
       y="50%" 
       textAnchor="middle" 
-      /* Используем dy вместо 100% y, чтобы текст центрировался по вертикали корректно */
       dy=".35em" 
       style={{ 
         fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"', 
         fontWeight: '900', 
         fontSize: '155px', 
-        letterSpacing: '-0.07em',
+        /* Заменяем em на px для кроссбраузерной стабильности */
+        letterSpacing: '-14px',
         userSelect: 'none',
         WebkitFontSmoothing: 'antialiased'
       }}
     >
-      <tspan dx="-0.01em">7</tspan>
-      <tspan dx="-0.03em">NB</tspan>
+      {/* Заменяем em на px в dx */}
+      <tspan dx="-1.5px">7</tspan>
+      <tspan dx="2.3px">NB</tspan>
     </text>
   </svg>
 );
